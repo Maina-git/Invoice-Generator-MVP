@@ -18,7 +18,7 @@ const ProtectedRoute = ({children}) => {
     }
 
   return (
-    <DashboardLayoute>{children ? children : <Outlet/>}</DashboardLayoute>
+    <DashboardLayout>{children ? children : <Outlet/>}</DashboardLayout>
   );
 }
 

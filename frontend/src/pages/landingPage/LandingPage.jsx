@@ -1,9 +1,10 @@
 import React from 'react';
+import Header from '../../components/landing/Header';
 
 const LandingPage = () => {
   return (
-    <div>
-      Landing Page
+    <div className="">
+      <Header />
     </div>
   );
 }

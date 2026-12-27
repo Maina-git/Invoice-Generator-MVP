@@ -12,6 +12,8 @@ import ProfilePage from './pages/profile/ProfilePage';
 import ProtectedRoute from './components/auth/ProtectedRoute';
 
 const App = () => {
+
+  
   return (
     <div>
       <Router>
